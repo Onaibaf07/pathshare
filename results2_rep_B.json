@@ -1,0 +1,135 @@
+{
+ "set": "rep",
+ "links": "B",
+ "by_virus": {
+  "wnv": {
+   "eligible": 8337,
+   "countries": 72,
+   "linked_papers": 210
+  },
+  "rabies": {
+   "eligible": 29564,
+   "countries": 132,
+   "linked_papers": 343
+  },
+  "hanta": {
+   "eligible": 14345,
+   "countries": 78,
+   "linked_papers": 340
+  },
+  "rvf": {
+   "eligible": 1794,
+   "countries": 33,
+   "linked_papers": 42
+  },
+  "jev": {
+   "eligible": 3363,
+   "countries": 19,
+   "linked_papers": 96
+  },
+  "tbev": {
+   "eligible": 3482,
+   "countries": 35,
+   "linked_papers": 77
+  },
+  "oropouche": {
+   "eligible": 3436,
+   "countries": 11,
+   "linked_papers": 11
+  },
+  "cchf": {
+   "eligible": 5339,
+   "countries": 53,
+   "linked_papers": 98
+  },
+  "hendra": {
+   "eligible": 213,
+   "countries": 2,
+   "linked_papers": 7
+  }
+ },
+ "totals": {
+  "records": 27319,
+  "papers": 715,
+  "patents": 98,
+  "records_pct": {
+   "US": 17.77,
+   "O": 67.36,
+   "L": 14.07,
+   "NA": 0.79
+  },
+  "authorship_pct": {
+   "O": 72.33,
+   "US": 18.53,
+   "L": 8.02,
+   "NA": 1.13
+  },
+  "patents_pct": {
+   "US": 72.45,
+   "O": 27.55
+  }
+ },
+ "R2": {
+  "pairs": 258,
+  "papers": 18,
+  "patents": 106,
+  "countries": 22,
+  "author_share": 0.029774489076814657,
+  "owner_share": 0.0,
+  "estimate": 0.029774489076814657,
+  "ci": [
+   0.0,
+   0.06306590886915794
+  ],
+  "p": 0.086,
+  "author_ci": [
+   0.0,
+   0.06306590886915794
+  ],
+  "owner_ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "R3": {
+  "pairs": 455,
+  "papers": 46,
+  "patents": 150,
+  "countries": 28,
+  "author_share": 0.11356451850957346,
+  "owner_share": 0.013186813186813187,
+  "estimate": 0.10037770532276027,
+  "ci": [
+   0.04499927408163436,
+   0.2396924586853507
+  ],
+  "p": 0.0009995002498750624,
+  "author_ci": [
+   0.05094193841840078,
+   0.26816804529714344
+  ],
+  "owner_ci": [
+   0.00370235198702352,
+   0.03318645299284851
+  ]
+ },
+ "R1": {
+  "estimate": 0.14074453676928145,
+  "ci": [
+   0.06807281289869983,
+   0.2808525441330726
+  ],
+  "p": 0.0009995002498750624,
+  "countries": 140
+ },
+ "holm": {
+  "R1": 0.0029985007496251873,
+  "R2": 0.086,
+  "R3": 0.0029985007496251873
+ },
+ "replicated": {
+  "R1": true,
+  "R2": false,
+  "R3": true
+ }
+}

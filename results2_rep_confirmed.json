@@ -1,0 +1,118 @@
+{
+ "set": "rep",
+ "links": "confirmed",
+ "by_virus": {
+  "wnv": {
+   "eligible": 8337,
+   "countries": 72,
+   "linked_papers": 310
+  },
+  "rabies": {
+   "eligible": 29564,
+   "countries": 132,
+   "linked_papers": 182
+  },
+  "hanta": {
+   "eligible": 14345,
+   "countries": 78,
+   "linked_papers": 197
+  },
+  "rvf": {
+   "eligible": 1794,
+   "countries": 33,
+   "linked_papers": 87
+  },
+  "jev": {
+   "eligible": 3363,
+   "countries": 19,
+   "linked_papers": 132
+  },
+  "tbev": {
+   "eligible": 3482,
+   "countries": 35,
+   "linked_papers": 102
+  },
+  "oropouche": {
+   "eligible": 3436,
+   "countries": 11,
+   "linked_papers": 29
+  },
+  "cchf": {
+   "eligible": 5339,
+   "countries": 53,
+   "linked_papers": 105
+  },
+  "hendra": {
+   "eligible": 213,
+   "countries": 2,
+   "linked_papers": 14
+  }
+ },
+ "totals": {
+  "records": 27319,
+  "papers": 313,
+  "patents": 27,
+  "records_pct": {
+   "US": 17.77,
+   "O": 67.36,
+   "L": 14.07,
+   "NA": 0.79
+  },
+  "authorship_pct": {
+   "US": 23.01,
+   "O": 66.38,
+   "L": 9.67,
+   "NA": 0.94
+  },
+  "patents_pct": {
+   "US": 72.22,
+   "O": 27.78
+  }
+ },
+ "R2": {
+  "pairs": 48,
+  "papers": 18,
+  "patents": 28,
+  "countries": 18,
+  "author_share": 0.0,
+  "owner_share": 0.0,
+  "not_estimable": true
+ },
+ "R3": {
+  "pairs": 114,
+  "papers": 24,
+  "patents": 67,
+  "countries": 22,
+  "author_share": 0.1565197716513506,
+  "owner_share": 0.0,
+  "estimate": 0.1565197716513506,
+  "ci": [
+   0.0468600666498994,
+   0.2764055670577409
+  ],
+  "p": 0.0009995002498750624,
+  "author_ci": [
+   0.0468600666498994,
+   0.2764055670577409
+  ],
+  "owner_ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "R1": {
+  "not_estimable": true,
+  "patents": 27,
+  "countries": 140
+ },
+ "holm": {
+  "R1": 1.0,
+  "R2": 1.0,
+  "R3": 0.0029985007496251873
+ },
+ "replicated": {
+  "R1": false,
+  "R2": false,
+  "R3": true
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "set": "orig",
+ "counts": {
+  "patent sequences": 34596,
+  "of 200 nt or more": 5302,
+  "matched sequences": 2102,
+  "matched, office JP": 986,
+  "matched, office KR": 253,
+  "matched, office WO": 586,
+  "matched, office EP": 220,
+  "matched, office US": 57
+ },
+ "matched_patents": 310,
+ "owner_known": 102,
+ "by_office": {
+  "KR": 66,
+  "JP": 132,
+  "WO": 105,
+  "EP": 56,
+  "US": 8
+ },
+ "origin_pct": {
+  "L": 24.42,
+  "O": 64.62,
+  "US": 9.04,
+  "NA": 1.92
+ },
+ "owner_pct": {
+  "US": 58.71,
+  "O": 40.31,
+  "NA": 0.98
+ },
+ "domestic_ownership_L": {
+  "estimate": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ],
+  "countries": 41,
+  "patents": 55
+ },
+ "domestic_ownership_O": {
+  "estimate": 0.049145030147711086,
+  "ci": [
+   0.0015639204992929636,
+   0.14067964932862106
+  ],
+  "countries": 43,
+  "patents": 85
+ }
+}

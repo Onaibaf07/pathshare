@@ -1,0 +1,147 @@
+{
+ "set": "orig",
+ "links": "confirmed",
+ "by_virus": {
+  "nipah": {
+   "eligible": 369,
+   "countries": 8,
+   "linked_papers": 108
+  },
+  "marburg": {
+   "eligible": 356,
+   "countries": 16,
+   "linked_papers": 84
+  },
+  "zika": {
+   "eligible": 2251,
+   "countries": 69,
+   "linked_papers": 490
+  },
+  "lassa": {
+   "eligible": 2694,
+   "countries": 12,
+   "linked_papers": 42
+  },
+  "ebola": {
+   "eligible": 3824,
+   "countries": 24,
+   "linked_papers": 225
+  },
+  "yellow_fever": {
+   "eligible": 1970,
+   "countries": 41,
+   "linked_papers": 74
+  },
+  "mpox": {
+   "eligible": 11426,
+   "countries": 59,
+   "linked_papers": 238
+  },
+  "dengue": {
+   "eligible": 58531,
+   "countries": 127,
+   "linked_papers": 570
+  },
+  "sarsr": {
+   "eligible": 857,
+   "countries": 18,
+   "linked_papers": 867
+  },
+  "mers": {
+   "eligible": 1700,
+   "countries": 35,
+   "linked_papers": 300
+  },
+  "influenza": {
+   "eligible": 97883,
+   "countries": 94,
+   "linked_papers": 436
+  }
+ },
+ "totals": {
+  "records": 80466,
+  "papers": 694,
+  "patents": 517,
+  "records_pct": {
+   "L": 26.43,
+   "O": 51.59,
+   "US": 20.67,
+   "NA": 1.3
+  },
+  "authorship_pct": {
+   "US": 26.12,
+   "O": 64.07,
+   "L": 7.27,
+   "NA": 2.54
+  },
+  "patents_pct": {
+   "US": 73.46,
+   "O": 26.05,
+   "L": 0.1,
+   "NA": 0.39
+  }
+ },
+ "R2": {
+  "pairs": 1113,
+  "papers": 147,
+  "patents": 575,
+  "countries": 32,
+  "author_share": 0.062304165336510356,
+  "owner_share": 0.0,
+  "estimate": 0.062304165336510356,
+  "ci": [
+   0.004064848702002235,
+   0.1397272536894045
+  ],
+  "p": 0.0009995002498750624,
+  "author_ci": [
+   0.004064848702002235,
+   0.1397272536894045
+  ],
+  "owner_ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "R3": {
+  "pairs": 2283,
+  "papers": 271,
+  "patents": 1026,
+  "countries": 39,
+  "author_share": 0.19653205381767747,
+  "owner_share": 0.015549715286903198,
+  "estimate": 0.18098233853077425,
+  "ci": [
+   0.0356415055988749,
+   0.3096439976160337
+  ],
+  "p": 0.001,
+  "author_ci": [
+   0.06247014180809125,
+   0.3261531782032848
+  ],
+  "owner_ci": [
+   0.004927934435422914,
+   0.04330226225387509
+  ]
+ },
+ "R1": {
+  "estimate": 0.26331841876004575,
+  "ci": [
+   0.10468547274572235,
+   0.5461110651407696
+  ],
+  "p": 0.0009995002498750624,
+  "countries": 153
+ },
+ "holm": {
+  "R1": 0.0029985007496251873,
+  "R2": 0.0029985007496251873,
+  "R3": 0.0029985007496251873
+ },
+ "replicated": {
+  "R1": true,
+  "R2": true,
+  "R3": true
+ }
+}
