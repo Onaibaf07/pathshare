@@ -1,5 +1,5 @@
 """Addendum 5: remaining viruses. Records and route B through the registered functions; paper search with logged retries."""
-import json,os,shutil,time,collect,linkb_ckpt,requests
+import papers_small,json,os,shutil,time,collect,linkb_ckpt,requests
 from run_queue2_list import Q
 def log(*a):
     s=time.strftime('%F %T ')+' '.join(map(str,a)); print(s,flush=True); open('execution3.log','a').write(s+'\n')
@@ -23,6 +23,6 @@ for name,tax,q in Q:
         if q=='influenza': shutil.copy('data/flu_h3n8/epmc_papers.json',p)
         else:
             for k in range(40):
-                try: v=collect.epmc_papers(f'{q} AND ACCESSION_TYPE:gen'); json.dump(v,open(p,'w')); log('PAPERS',name,len(v)); break
+                try: v=papers_small.epmc_papers(f'{q} AND ACCESSION_TYPE:gen'); json.dump(v,open(p,'w')); log('PAPERS',name,len(v)); break
                 except Exception as e: log('search unavailable, retry',name); time.sleep(60)
 log('QUEUE3 FINISHED')
