@@ -24,27 +24,33 @@ def citations(want):
             if row['patent'][:3].lower() == 'ep-' and row['oaid'] in want and int(row['confscore']) >= 5:
                 p = row['patent'].lower().split('-'); out.add((want[row['oaid']], p[1], p[2].upper() if len(p) > 2 else 'A1'))
     out = sorted(out); json.dump(out, open('ep/cites.json', 'w')); return out
+def fetch(n, k):
+    """One document; the server answers 500 for a kind that does not exist, so a second 500 is taken as absent."""
+    for t in range(2):
+        try:
+            r = requests.get(EPS.format(n=n, k=k), timeout=60)
+            if r.status_code == 200: return r.text
+            if r.status_code == 404: return None
+        except requests.RequestException: pass
+        time.sleep(2)
+    return None
+def parse(x, tag):
+    cs = [(re.search(r'<ctry>([A-Z]{2})</ctry>', b) or [None, None])[1] for b in re.findall(rf'<{tag}>.*?</{tag}>', x, re.S)]
+    d = re.search(r'<B140>\s*<date>(\d{4})', x); return [c for c in cs if c], (int(d.group(1)) if d else None)
 def owner(n, kinds):
-    """Countries and year for one publication number; tries the kinds named by the citation file, then the usual ones."""
-    best = None
-    for k in list(dict.fromkeys(list(kinds) + ['B1', 'A1', 'A2'])):
-        for t in range(4):
-            try:
-                r = requests.get(EPS.format(n=n, k=k), timeout=60)
-                if r.status_code in (200, 404): break
-            except requests.RequestException: pass
-            time.sleep(2 + 3 * t)
-        else: continue
-        if r.status_code != 200: continue
-        x = r.text; pr = re.findall(r'<B731>.*?</B731>', x, re.S); ap = re.findall(r'<B711>.*?</B711>', x, re.S)
-        cs = [(re.search(r'<ctry>([A-Z]{2})</ctry>', b) or [None, None])[1] for b in (pr or ap)]
-        d = re.search(r'<B140>\s*<date>(\d{4})', x); y = int(d.group(1)) if d else None
-        cand = {'c': [c for c in cs if c], 'y': y, 'proprietor': bool(pr)}
-        if best is None or (cand['proprietor'] and not best['proprietor']): best = {**cand, 'y': min([v for v in (y, (best or {}).get('y')) if v] or [None])}
-        elif y and best.get('y') and y < best['y']: best['y'] = y
-        if best and best['proprietor'] and best['c']: break
-        time.sleep(0.2)
-    return best or {'c': [], 'y': None, 'proprietor': False}
+    """Granted patent (B1): proprietors and its publication year. Otherwise applicants of the application publications and the earliest year."""
+    x = fetch(n, 'B1')
+    if x:
+        c, y = parse(x, 'B731')
+        if not c: c, _ = parse(x, 'B711')
+        return {'c': c, 'y': y, 'proprietor': True}
+    c, ys = [], []
+    for k in list(dict.fromkeys([k for k in kinds if k != 'B1'] + ['A1', 'A2'])):
+        x = fetch(n, k)
+        if x:
+            ck, y = parse(x, 'B711'); c = c or ck
+            if y: ys.append(y)
+    return {'c': c, 'y': min(ys) if ys else None, 'proprietor': False}
 def owners(cites):
     kinds = collections.defaultdict(set); O = {}
     for _, n, k in cites: kinds[n].add(k)
@@ -52,7 +58,7 @@ def owners(cites):
     for i, n in enumerate(sorted(kinds)):
         if n in O: continue
         O[n] = owner(n, sorted(kinds[n]))
-        if i % 50 == 0: json.dump(O, open('ep/owners.json', 'w')); print('EPS', i, 'of', len(kinds), flush=True)
+        if len(O) % 25 == 0: json.dump(O, open('ep/owners.json', 'w')); print('EPS', len(O), 'of', len(kinds), flush=True)
     json.dump(O, open('ep/owners.json', 'w')); return O
 def run():
     os.makedirs('ep', exist_ok=True); download(); low = cv.wb()[0]; VO, VR = A2.load_orig(), A2.load_rep()

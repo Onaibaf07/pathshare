@@ -1,0 +1,61 @@
+{
+ "set": "rep",
+ "papers_cited": 78,
+ "documents": 286,
+ "by_office_n": {
+  "US": 176,
+  "WO": 48,
+  "EP": 40,
+  "CN": 12,
+  "KR": 3,
+  "FR": 2,
+  "RU": 2,
+  "GB": 1,
+  "HR": 1,
+  "ES": 1
+ },
+ "by_office_pct": {
+  "US": 61.54,
+  "WO": 16.78,
+  "EP": 13.99,
+  "CN": 4.2,
+  "KR": 1.05,
+  "FR": 0.7,
+  "RU": 0.7,
+  "GB": 0.35,
+  "HR": 0.35,
+  "ES": 0.35
+ },
+ "by_office_group_pct": {
+  "US": 61.54,
+  "regional": 30.77,
+  "national, other": 7.69
+ },
+ "offices_in_file": 42,
+ "group_L_national_offices_in_file": {
+  "MD": 1348,
+  "PH": 56
+ },
+ "G2_L": {
+  "pairs": 389,
+  "countries": 22,
+  "documents": 151,
+  "home_office_share": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ],
+  "countries_with_any_home_filing": 0
+ },
+ "G2_O": {
+  "pairs": 607,
+  "countries": 28,
+  "documents": 216,
+  "home_office_share": 0.011532125205930808,
+  "ci": [
+   0.0,
+   0.04844307422011212
+  ],
+  "countries_with_any_home_filing": 2
+ }
+}

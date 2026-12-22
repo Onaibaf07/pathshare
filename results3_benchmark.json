@@ -1,0 +1,106 @@
+{
+ "sequence_papers": 1676,
+ "sequence_papers_in_the_six_journals": 443,
+ "control_papers": 56729,
+ "patents_sequence": 693,
+ "patents_control": 16030,
+ "ownership_pct_sequence": {
+  "O": 21.87,
+  "US": 77.72,
+  "L": 0.12,
+  "NA": 0.29
+ },
+ "ownership_pct_control": {
+  "O": 28.61,
+  "US": 70.31,
+  "NA": 0.84,
+  "L": 0.24
+ },
+ "B1": {
+  "sequence_units": 325,
+  "control_units": 871,
+  "countries_sequence": 19,
+  "countries_control": 34,
+  "patents_sequence": 203,
+  "patents_control": 530,
+  "sequence_mean": 0.003076923076923077,
+  "control_weighted_mean": 0.011611721611721611,
+  "estimate": -0.008534798534798535,
+  "ci": [
+   -0.016175597942476118,
+   0.010153078926527075
+  ],
+  "p": 0.906,
+  "sequence_units_with_support": 325,
+  "sequence_units_all": 325,
+  "authorship_third_cutpoints": [
+   0.26666666666666666,
+   0.4444444444444444
+  ],
+  "mean_authorship_sequence": 0.3535913855767967,
+  "mean_authorship_control": 0.25946899869646667,
+  "control_unweighted_mean": 0.008036739380022962,
+  "reading": "no evidence of a difference"
+ },
+ "B2": {
+  "sequence_units": 1121,
+  "control_units": 27542,
+  "countries_sequence": 39,
+  "countries_control": 71,
+  "patents_sequence": 554,
+  "patents_control": 10644,
+  "sequence_mean": 0.05057983942908118,
+  "control_weighted_mean": 0.07377356411656696,
+  "estimate": -0.023193724687485782,
+  "ci": [
+   -0.05647781292483677,
+   0.004153678182541092
+  ],
+  "p": 0.112,
+  "sequence_units_with_support": 1121,
+  "sequence_units_all": 1121,
+  "authorship_third_cutpoints": [
+   0.25,
+   0.875
+  ],
+  "mean_authorship_sequence": 0.5492699934173917,
+  "mean_authorship_control": 0.6440097873486332,
+  "control_unweighted_mean": 0.08108585675211191,
+  "reading": "no evidence of a difference"
+ },
+ "B1_same_journals": {
+  "sequence_units": 45,
+  "control_units": 871,
+  "countries_sequence": 6,
+  "countries_control": 34,
+  "patents_sequence": 37,
+  "patents_control": 530,
+  "not_estimable": true
+ },
+ "B2_same_journals": {
+  "sequence_units": 284,
+  "control_units": 27542,
+  "countries_sequence": 21,
+  "countries_control": 71,
+  "patents_sequence": 201,
+  "patents_control": 10644,
+  "sequence_mean": 0.056338028169014086,
+  "control_weighted_mean": 0.08214904202972113,
+  "estimate": -0.025811013860707048,
+  "ci": [
+   -0.07336497192042667,
+   0.06443963836727976
+  ],
+  "p": 0.559,
+  "sequence_units_with_support": 284,
+  "sequence_units_all": 284,
+  "authorship_third_cutpoints": [
+   0.2222222222222222,
+   0.9999999999999999
+  ],
+  "mean_authorship_sequence": 0.5791885236705473,
+  "mean_authorship_control": 0.6440097873486332,
+  "control_unweighted_mean": 0.08108585675211191,
+  "reading": "no evidence of a difference"
+ }
+}

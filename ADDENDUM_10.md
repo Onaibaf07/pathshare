@@ -26,3 +26,20 @@ benchmark.py as changed for this addendum is committed with it, before it is run
 ## 5. Other notes
 
 Version 2.0 of the Zenodo deposit was published on 22 December 2026 (doi 10.5281/zenodo.25526264). It contains the materials up to Addendum 7, including the patent count corrected in Addendum 9, part B.
+
+## 6. Results (added 22 December 2026, after the run; results3_benchmark.json)
+
+Europe PMC returned 58,025 papers with a PMID (58,043 hits). After exclusions, 56,729 control papers; 16,030 United States patents cite them within the window. Sequence papers published 1995 to 2014: 1,676 (443 in the six journals), cited by 693 patents.
+
+Ownership of all citing patents: sequence papers, United States 77.72%, group O 21.87%, group L 0.12%; control papers, United States 70.31%, group O 28.61%, group L 0.24%.
+
+| Test | Sequence papers | Control (weighted) | Difference | 95% interval | p | Reading |
+|---|---|---|---|---|---|---|
+| B1, group L author countries (325 and 871 units; 19 and 34 countries) | 0.0031 | 0.0116 | -0.0085 | -0.0162 to 0.0102 | 0.91 | no evidence of a difference |
+| B2, group O (1,121 and 27,542 units; 39 and 71 countries) | 0.0506 | 0.0738 | -0.0232 | -0.0565 to 0.0042 | 0.11 | no evidence of a difference |
+| B1, same six journals | | | | | | not estimable (6 countries) |
+| B2, same six journals (284 units, 21 countries) | 0.0563 | 0.0821 | -0.0258 | -0.0734 to 0.0644 | 0.56 | no evidence of a difference |
+
+Mean authorship share of the unit's country: group L 0.354 (sequence) and 0.259 (control, unweighted); group O 0.549 and 0.644. All sequence units fell in cells with control units.
+
+Reading: the share of patent ownership held in the countries of the authors is low for sequence papers and for other virology papers alike. The point estimates are lower for sequence papers in both groups, but the intervals include zero. The data give no evidence of a gap specific to papers that first publish virus sequences.

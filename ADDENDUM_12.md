@@ -33,3 +33,21 @@ If an open source of applicant countries for other offices becomes reachable (th
 ## Code
 
 globaloffice.py is committed with this addendum, before it is run (MANIFEST_addendum12_code.sha256).
+
+## Results (added 22 December 2026, after the run; results5_global_orig.json, results5_global_rep.json)
+
+The file has 42 office codes. Two are national offices of group L countries: Moldova (1,348 rows over all fields) and the Philippines (56 rows).
+
+| | Original viruses | Replication viruses |
+|---|---|---|
+| Papers cited | 258 | 78 |
+| Citing patent documents | 1,365 | 286 |
+| United States | 953 (69.82%) | 176 (61.54%) |
+| Patent Cooperation Treaty | 179 (13.11%) | 48 (16.78%) |
+| European Patent Office | 138 (10.11%) | 40 (13.99%) |
+| China | 66 (4.84%) | 12 (4.20%) |
+| Other national offices | 28 (KR 8, AU 6, RU 4, JP 4, TW 3, FR 1, IL 1, GB 1) and Eurasian 1 | 10 (KR 3, FR 2, RU 2, GB 1, HR 1, ES 1) |
+| G2, group L: share filed at the national office of the country of collection | 0 (41 countries, 1,460 pairs, 740 documents) | 0 (22 countries, 389 pairs, 151 documents) |
+| G2, group O | 0.0140 (0 to 0.0280; 46 countries; 1 country with any home filing) | 0.0115 (0 to 0.0484; 28 countries; 2 countries) |
+
+The zero for group L cannot be separated from coverage: only two national offices of group L countries are in the file. The result supports the concentration of filings in the United States, the Patent Cooperation Treaty route and the European Patent Office (93% of documents in the original viruses, 92% in the replication viruses), and nothing about filings in offices the file does not cover.
