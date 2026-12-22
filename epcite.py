@@ -19,10 +19,10 @@ def citations(want):
     if os.path.exists('ep/cites.json'): return json.load(open('ep/cites.json'))
     out = set()
     with open(F) as f:
-        r = csv.reader(f); h = next(r); assert h[:4] == ['reftype', 'confscore', 'oaid', 'patent'], h
+        r = csv.DictReader(f); assert {'oaid', 'patent', 'confscore'} <= set(r.fieldnames), r.fieldnames
         for row in r:
-            if row[3][:3].lower() == 'ep-' and row[2] in want and int(row[1]) >= 5:
-                p = row[3].lower().split('-'); out.add((want[row[2]], p[1], p[2].upper() if len(p) > 2 else 'A1'))
+            if row['patent'][:3].lower() == 'ep-' and row['oaid'] in want and int(row['confscore']) >= 5:
+                p = row['patent'].lower().split('-'); out.add((want[row['oaid']], p[1], p[2].upper() if len(p) > 2 else 'A1'))
     out = sorted(out); json.dump(out, open('ep/cites.json', 'w')); return out
 def owner(n, kinds):
     """Countries and year for one publication number; tries the kinds named by the citation file, then the usual ones."""
