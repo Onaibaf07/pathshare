@@ -1,0 +1,97 @@
+{
+ "n": 996,
+ "labels": {
+  "G": 158,
+  "R": 540,
+  "M": 273,
+  "U": 25
+ },
+ "link_precision": [
+  1.0,
+  0.996,
+  1.0
+ ],
+ "reuse_links": 917,
+ "reuse_labels": {
+  "G": 87,
+  "R": 534,
+  "M": 271,
+  "U": 25
+ },
+ "reuse_precision": [
+  0.599,
+  0.566,
+  0.63
+ ],
+ "not_generated_precision": [
+  0.902,
+  0.881,
+  0.92
+ ],
+ "both_routes_links": 79,
+ "both_routes_labels": {
+  "G": 71,
+  "R": 6,
+  "M": 2
+ },
+ "agreement": 0.965,
+ "kappa": 0.944,
+ "n_double": 200,
+ "by_virus": {
+  "influenza": {
+   "n": 92,
+   "reused": 0.58,
+   "generated": 0.2
+  },
+  "mers": {
+   "n": 69,
+   "reused": 0.7,
+   "generated": 0.12
+  },
+  "lassa": {
+   "n": 36,
+   "reused": 0.56,
+   "generated": 0.17
+  },
+  "zika": {
+   "n": 170,
+   "reused": 0.36,
+   "generated": 0.07
+  },
+  "dengue": {
+   "n": 131,
+   "reused": 0.5,
+   "generated": 0.18
+  },
+  "nipah": {
+   "n": 48,
+   "reused": 0.58,
+   "generated": 0.02
+  },
+  "ebola": {
+   "n": 66,
+   "reused": 0.7,
+   "generated": 0.06
+  },
+  "sarsr": {
+   "n": 132,
+   "reused": 0.87,
+   "generated": 0.0
+  },
+  "mpox": {
+   "n": 61,
+   "reused": 0.74,
+   "generated": 0.08
+  },
+  "marburg": {
+   "n": 44,
+   "reused": 0.7,
+   "generated": 0.02
+  },
+  "yellow_fever": {
+   "n": 43,
+   "reused": 0.51,
+   "generated": 0.21
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "nipah": {
+  "frame": 180,
+  "target": 51,
+  "no_pmcid": 0,
+  "no_text_or_accession": 7,
+  "obtained": 51
+ },
+ "marburg": {
+  "frame": 169,
+  "target": 50,
+  "no_pmcid": 0,
+  "no_text_or_accession": 16,
+  "obtained": 50
+ },
+ "zika": {
+  "frame": 1732,
+  "target": 175,
+  "no_pmcid": 0,
+  "no_text_or_accession": 20,
+  "obtained": 175
+ },
+ "lassa": {
+  "frame": 105,
+  "target": 45,
+  "no_pmcid": 0,
+  "no_text_or_accession": 6,
+  "obtained": 45
+ },
+ "ebola": {
+  "frame": 425,
+  "target": 70,
+  "no_pmcid": 0,
+  "no_text_or_accession": 12,
+  "obtained": 70
+ },
+ "yellow_fever": {
+  "frame": 177,
+  "target": 50,
+  "no_pmcid": 0,
+  "no_text_or_accession": 7,
+  "obtained": 50
+ },
+ "mpox": {
+  "frame": 354,
+  "target": 65,
+  "no_pmcid": 0,
+  "no_text_or_accession": 3,
+  "obtained": 65
+ },
+ "dengue": {
+  "frame": 1456,
+  "target": 153,
+  "no_pmcid": 1,
+  "no_text_or_accession": 28,
+  "obtained": 153
+ },
+ "sarsr": {
+  "frame": 1215,
+  "target": 134,
+  "no_pmcid": 0,
+  "no_text_or_accession": 26,
+  "obtained": 134
+ },
+ "mers": {
+  "frame": 470,
+  "target": 74,
+  "no_pmcid": 0,
+  "no_text_or_accession": 13,
+  "obtained": 74
+ },
+ "influenza": {
+  "frame": 1154,
+  "target": 129,
+  "no_pmcid": 0,
+  "no_text_or_accession": 41,
+  "obtained": 129
+ }
+}
