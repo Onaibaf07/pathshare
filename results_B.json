@@ -1,0 +1,595 @@
+{
+ "main_link_set": "B",
+ "records": {
+  "nipah": {
+   "eligible": 369,
+   "countries": 8,
+   "papers": 187,
+   "external_deposit_pct": 26.0
+  },
+  "marburg": {
+   "eligible": 356,
+   "countries": 16,
+   "papers": 176,
+   "external_deposit_pct": 89.6
+  },
+  "zika": {
+   "eligible": 2251,
+   "countries": 69,
+   "papers": 1767,
+   "external_deposit_pct": 40.6
+  },
+  "lassa": {
+   "eligible": 2694,
+   "countries": 12,
+   "papers": 113,
+   "external_deposit_pct": 94.6
+  },
+  "ebola": {
+   "eligible": 3824,
+   "countries": 24,
+   "papers": 448,
+   "external_deposit_pct": 96.7
+  },
+  "yellow_fever": {
+   "eligible": 1970,
+   "countries": 41,
+   "papers": 201,
+   "external_deposit_pct": 49.0
+  },
+  "mpox": {
+   "eligible": 11426,
+   "countries": 59,
+   "papers": 368,
+   "external_deposit_pct": 4.9
+  },
+  "dengue": {
+   "eligible": 58531,
+   "countries": 127,
+   "papers": 1667,
+   "external_deposit_pct": 31.8
+  },
+  "sarsr": {
+   "eligible": 857,
+   "countries": 18,
+   "papers": 1232,
+   "external_deposit_pct": 1.9
+  },
+  "mers": {
+   "eligible": 1700,
+   "countries": 35,
+   "papers": 486,
+   "external_deposit_pct": 72.8
+  },
+  "influenza": {
+   "eligible": 97883,
+   "countries": 94,
+   "papers": 1534,
+   "external_deposit_pct": 26.8
+  }
+ },
+ "reuse": {
+  "nipah": {
+   "units": 272,
+   "any": 11.8,
+   "first_last": 9.2,
+   "fractional": 9.0
+  },
+  "marburg": {
+   "units": 219,
+   "any": 6.4,
+   "first_last": 5.5,
+   "fractional": 4.3
+  },
+  "zika": {
+   "units": 3121,
+   "any": 29.3,
+   "first_last": 25.3,
+   "fractional": 24.2
+  },
+  "lassa": {
+   "units": 136,
+   "any": 22.8,
+   "first_last": 13.2,
+   "fractional": 12.6
+  },
+  "ebola": {
+   "units": 697,
+   "any": 9.9,
+   "first_last": 3.6,
+   "fractional": 4.0
+  },
+  "yellow_fever": {
+   "units": 259,
+   "any": 34.4,
+   "first_last": 30.1,
+   "fractional": 29.8
+  },
+  "mpox": {
+   "units": 645,
+   "any": 27.6,
+   "first_last": 23.7,
+   "fractional": 22.2
+  },
+  "dengue": {
+   "units": 3519,
+   "any": 23.3,
+   "first_last": 20.1,
+   "fractional": 18.7
+  },
+  "sarsr": {
+   "units": 1698,
+   "any": 25.3,
+   "first_last": 22.3,
+   "fractional": 21.4
+  },
+  "mers": {
+   "units": 844,
+   "any": 21.7,
+   "first_last": 18.2,
+   "fractional": 16.4
+  },
+  "influenza": {
+   "units": 1612,
+   "any": 38.8,
+   "first_last": 33.9,
+   "fractional": 32.2
+  }
+ },
+ "first_publication": {
+  "nipah": {
+   "units": 19,
+   "any": 89.5,
+   "first_last": 73.7,
+   "fractional": 72.6
+  },
+  "marburg": {
+   "units": 28,
+   "any": 57.1,
+   "first_last": 32.1,
+   "fractional": 29.3
+  },
+  "zika": {
+   "units": 138,
+   "any": 70.3,
+   "first_last": 55.8,
+   "fractional": 54.0
+  },
+  "lassa": {
+   "units": 41,
+   "any": 61.0,
+   "first_last": 29.3,
+   "fractional": 25.6
+  },
+  "ebola": {
+   "units": 68,
+   "any": 64.7,
+   "first_last": 32.4,
+   "fractional": 29.5
+  },
+  "yellow_fever": {
+   "units": 95,
+   "any": 50.5,
+   "first_last": 42.1,
+   "fractional": 39.6
+  },
+  "mpox": {
+   "units": 42,
+   "any": 61.9,
+   "first_last": 50.0,
+   "fractional": 45.1
+  },
+  "dengue": {
+   "units": 783,
+   "any": 53.4,
+   "first_last": 46.5,
+   "fractional": 44.0
+  },
+  "sarsr": {
+   "units": 43,
+   "any": 95.3,
+   "first_last": 90.7,
+   "fractional": 87.4
+  },
+  "mers": {
+   "units": 85,
+   "any": 89.4,
+   "first_last": 61.2,
+   "fractional": 56.0
+  },
+  "influenza": {
+   "units": 791,
+   "any": 85.1,
+   "first_last": 73.2,
+   "fractional": 70.1
+  }
+ },
+ "patents": {
+  "citations": 8250,
+  "patents": 3645,
+  "dated": 2817,
+  "owner_known": 2709,
+  "owner_share_pct": [
+   [
+    "US",
+    76.0
+   ],
+   [
+    "GB",
+    3.4
+   ],
+   [
+    "FR",
+    2.4
+   ],
+   [
+    "CA",
+    1.9
+   ],
+   [
+    "CN",
+    1.8
+   ],
+   [
+    "BE",
+    1.8
+   ],
+   [
+    "DE",
+    1.6
+   ],
+   [
+    "NL",
+    1.5
+   ]
+  ]
+ },
+ "H1": {
+  "estimate": -0.6953044361791766,
+  "se": 0.048754277058829405,
+  "p": 3.807177124513112e-46,
+  "optimizer": "bfgs",
+  "country_var": 0.13097172024344822,
+  "n": 1196,
+  "countries": 117,
+  "clustered_OLS": {
+   "estimate": -0.6953044361791791,
+   "se": 0.09818547654547793,
+   "p": 1.4256061202904193e-12
+  },
+  "stages": {
+   "authorship": {
+    "n": 598,
+    "median_ratio": 0.5,
+    "zero_pct": 35.1
+   },
+   "patent": {
+    "n": 598,
+    "median_ratio": 0.0,
+    "zero_pct": 89.8
+   }
+  }
+ },
+ "H1_without_US": {
+  "estimate": -0.7207447229053616,
+  "se": 0.04414766500994487,
+  "p": 6.471659978328271e-60,
+  "optimizer": "bfgs",
+  "country_var": 0.08373189838987359,
+  "n": 1152,
+  "countries": 116,
+  "clustered_OLS": {
+   "estimate": -0.7207447229053603,
+   "se": 0.06089473015818909,
+   "p": 2.545585840226463e-32
+  },
+  "stages": {
+   "authorship": {
+    "n": 576,
+    "median_ratio": 0.424,
+    "zero_pct": 36.5
+   },
+   "patent": {
+    "n": 576,
+    "median_ratio": 0.0,
+    "zero_pct": 93.8
+   }
+  }
+ },
+ "H1_pooled_years": {
+  "estimate": -0.6516037827751642,
+  "se": 0.07101901894439624,
+  "p": 4.5132170761111394e-20,
+  "optimizer": "bfgs",
+  "country_var": 0.06170803090522843,
+  "n": 336,
+  "countries": 117,
+  "clustered_OLS": {
+   "estimate": -0.6516037827751655,
+   "se": 0.08279684646394468,
+   "p": 3.548946589654932e-15
+  },
+  "stages": {
+   "authorship": {
+    "n": 168,
+    "median_ratio": 0.665,
+    "zero_pct": 26.2
+   },
+   "patent": {
+    "n": 168,
+    "median_ratio": 0.0,
+    "zero_pct": 86.3
+   }
+  }
+ },
+ "H2": {
+  "estimate": 0.30013655507541404,
+  "se": 0.118640914795881,
+  "p": 0.011413093621834796,
+  "optimizer": "bfgs",
+  "country_var": 0.08934621795284574,
+  "n": 1000,
+  "countries": 85,
+  "clustered_OLS": {
+   "estimate": 0.30013655507541337,
+   "se": 0.19867537261467155,
+   "p": 0.13086789222180037
+  },
+  "countries_low": 29,
+  "countries_other": 56
+ },
+ "H2_without_US": {
+  "estimate": 0.4283615632750386,
+  "se": 0.10579901795417364,
+  "p": 5.147571839486083e-05,
+  "optimizer": "bfgs",
+  "country_var": 0.05613060784364249,
+  "n": 956,
+  "countries": 84,
+  "clustered_OLS": {
+   "estimate": 0.4283615632750387,
+   "se": 0.12928906302858686,
+   "p": 0.0009223234602685217
+  }
+ },
+ "recall_by_income": {
+  "other": {
+   "pairs": 30176,
+   "recall": 0.145
+  },
+  "low": {
+   "pairs": 10531,
+   "recall": 0.176
+  }
+ },
+ "retention_reuse": {
+  "cells": 1059,
+  "countries": 135,
+  "median_all": 0.37,
+  "by_low": {
+   "0.0": {
+    "cells": 617,
+    "median": 0.682,
+    "zero_pct": 32.6
+   },
+   "1.0": {
+    "cells": 421,
+    "median": 0.029,
+    "zero_pct": 49.4
+   }
+  },
+  "by_virus": {
+   "dengue": {
+    "cells": 376,
+    "median": 0.251
+   },
+   "ebola": {
+    "cells": 31,
+    "median": 0.06
+   },
+   "influenza": {
+    "cells": 456,
+    "median": 0.602
+   },
+   "lassa": {
+    "cells": 20,
+    "median": 0.145
+   },
+   "marburg": {
+    "cells": 9,
+    "median": 0.082
+   },
+   "mers": {
+    "cells": 39,
+    "median": 0.297
+   },
+   "mpox": {
+    "cells": 7,
+    "median": 0.324
+   },
+   "nipah": {
+    "cells": 10,
+    "median": 0.491
+   },
+   "sarsr": {
+    "cells": 21,
+    "median": 0.623
+   },
+   "yellow_fever": {
+    "cells": 28,
+    "median": 0.077
+   },
+   "zika": {
+    "cells": 62,
+    "median": 0.134
+   }
+  }
+ },
+ "H4a": {
+  "estimate": 0.5745460526247448,
+  "se": 0.29464734171661455,
+  "p": 0.0653414412641067,
+  "n_countries": 21
+ },
+ "H4a_event": {
+  "by_year": {
+   "-5": {
+    "estimate": 0.17278506055550175,
+    "se": 0.29913965022413336,
+    "n": 5
+   },
+   "-4": {
+    "estimate": -1.0603276063613167,
+    "se": 0.37906629520836144,
+    "n": 4
+   },
+   "-3": {
+    "estimate": -0.6273087503652057,
+    "se": 0.4962998771068192,
+    "n": 7
+   },
+   "-2": {
+    "estimate": -0.7618548226319438,
+    "se": 0.37200669501705197,
+    "n": 4
+   },
+   "0": {
+    "estimate": -0.3016139786540296,
+    "se": 0.4121676939283098,
+    "n": 8
+   },
+   "1": {
+    "estimate": 0.33196323995808463,
+    "se": 0.4437976693746979,
+    "n": 8
+   },
+   "2": {
+    "estimate": -0.5968207938334332,
+    "se": 0.576265076251482,
+    "n": 8
+   },
+   "3": {
+    "estimate": 0.4319617289259131,
+    "se": 0.29400209287187207,
+    "n": 7
+   },
+   "4": {
+    "estimate": -0.7736833434416819,
+    "se": 0.5348548564517981,
+    "n": 8
+   },
+   "5": {
+    "estimate": -0.13935552330297002,
+    "se": 0.5814646402259374,
+    "n": 5
+   }
+  },
+  "pretrend_p": 0.0074571059808665584
+ },
+ "H4a_robustness": {
+  "without_US_CN": {
+   "estimate": 0.6659301789617534,
+   "se": 0.31639461339821984,
+   "p": 0.049626679389856765,
+   "n_countries": 19
+  },
+  "route_A": {
+   "estimate": -0.1301457810313707,
+   "se": 0.2629044515360466,
+   "p": 0.6259730962910595,
+   "n_countries": 21
+  },
+  "route_B": {
+   "estimate": 0.5745460526247448,
+   "se": 0.29464734171661455,
+   "p": 0.0653414412641067,
+   "n_countries": 21
+  },
+  "followup_3": {
+   "estimate": 0.6076779382091386,
+   "se": 0.29849778287926637,
+   "p": 0.05523599236459653,
+   "n_countries": 21
+  },
+  "followup_7": {
+   "estimate": 0.571123509350951,
+   "se": 0.29386437313138863,
+   "p": 0.06616347249047069,
+   "n_countries": 21
+  },
+  "domestic_deposits": {
+   "estimate": -0.07327235372496588,
+   "se": 0.2179715447767759,
+   "p": 0.7454006907771736,
+   "n_countries": 9
+  },
+  "without_zero_cells": {
+   "estimate": 0.1680630515459813,
+   "se": 0.2605783157893295,
+   "p": 0.531089408728526,
+   "n_countries": 13
+  },
+  "missing_country_to_submitter": {
+   "estimate": 0.3976754769129456,
+   "se": 0.2660312819654829,
+   "p": 0.14916167823983667,
+   "n_countries": 23
+  },
+  "H5N1_H7N9_H9N2_only": {
+   "estimate": 0.03288354795357675,
+   "se": 0.1628101452122698,
+   "p": 0.842841874058125,
+   "n_countries": 15
+  },
+  "with_SARS_CoV_2": {
+   "estimate": 0.4994799387672476,
+   "se": 0.2752507483354738,
+   "p": 0.08460908337984507,
+   "n_countries": 21
+  }
+ },
+ "sars2_reuse": {
+  "sars2": {
+   "units": 6024,
+   "any": 37.3,
+   "first_last": 34.8,
+   "fractional": 33.5
+  }
+ },
+ "H4b": {
+  "overall_att": 0.09363712961082775,
+  "se": 0.22724523621551376,
+  "p": 0.6803004209830561,
+  "by_event_time": {
+   "-3": -0.03773951132931362,
+   "-2": 0.0691126947213354,
+   "0": -0.178490992267267,
+   "1": 0.02637020829277136,
+   "2": 0.31103741096419146,
+   "3": -0.2679342284674855,
+   "4": 0.2027933532998079,
+   "5": 0.46804702584294827
+  }
+ },
+ "H3": {
+  "coef": -0.0011628572556923679,
+  "se": 0.02068927103923425,
+  "p": 0.955177852053894,
+  "n": 539
+ },
+ "H5": {
+  "estimate": 0.3325396825396825,
+  "se": 0.1163287407020651,
+  "p": 0.02885379712610935,
+  "n_countries": 7
+ },
+ "primary_holm": {
+  "H1": 1.1421531373539336e-45,
+  "H2": 0.022826187243669593,
+  "H4a": 0.0653414412641067
+ },
+ "flags": {
+  "H4a_pretrend_inconclusive": true,
+  "H2_recall_inconclusive": false
+ }
+}

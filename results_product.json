@@ -1,0 +1,44 @@
+{
+ "n": 196,
+ "contributors": 68,
+ "censored": 0,
+ "median_days_by_quartile": {
+  "0": 98.0,
+  "1": 77.0,
+  "2": 71.0,
+  "3": 59.0,
+  "4": 37.0
+ },
+ "cox": {
+  "low": {
+   "exp(coef)": 0.3429,
+   "exp(coef) lower 95%": 0.2514,
+   "exp(coef) upper 95%": 0.4677,
+   "p": 0.0
+  },
+  "quartile_1": {
+   "exp(coef)": 1.2919,
+   "exp(coef) lower 95%": 0.7721,
+   "exp(coef) upper 95%": 2.1615,
+   "p": 0.3295
+  },
+  "quartile_2": {
+   "exp(coef)": 2.4451,
+   "exp(coef) lower 95%": 1.4353,
+   "exp(coef) upper 95%": 4.1654,
+   "p": 0.001
+  },
+  "quartile_3": {
+   "exp(coef)": 2.1303,
+   "exp(coef) lower 95%": 1.2671,
+   "exp(coef) upper 95%": 3.5814,
+   "p": 0.0043
+  },
+  "quartile_4": {
+   "exp(coef)": 2.197,
+   "exp(coef) lower 95%": 1.2935,
+   "exp(coef) upper 95%": 3.7316,
+   "p": 0.0036
+  }
+ }
+}

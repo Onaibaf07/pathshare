@@ -1,0 +1,187 @@
+{
+ "A_all": {
+  "observed_slope": -0.42855348321882203,
+  "observed_zero_share": 0.8584905660377359,
+  "null_mean": -0.30417921095933964,
+  "null_2.5_97.5": [
+   -0.3385282847089826,
+   -0.266361419173391
+  ],
+  "null_zero_share": 0.7542452830188678,
+  "p_lower": 0.0033222591362126247,
+  "mechanical_share": 0.7097812125447686
+ },
+ "A_without_US": {
+  "observed_slope": -0.4551520569114638,
+  "observed_zero_share": 0.8970099667774086,
+  "null_mean": -0.30907539961209124,
+  "null_2.5_97.5": [
+   -0.3432508180026376,
+   -0.2734202754523928
+  ],
+  "null_zero_share": 0.7907585825027685,
+  "p_lower": 0.0033222591362126247,
+  "mechanical_share": 0.6790596569185945
+ },
+ "B_B_all": {
+  "pairs": 3080,
+  "countries": 92,
+  "papers": 261,
+  "patents": 1100,
+  "domestic_author_share": 0.35050386051921567,
+  "any_domestic_author": 0.5951298701298702,
+  "domestic_owner_share": 0.06972943722943722,
+  "owner_ci": [
+   0.006443834751054109,
+   0.1851762590576786
+  ],
+  "author_ci": [
+   0.23016142179431945,
+   0.44812785629669416
+  ]
+ },
+ "B_B_without_US": {
+  "pairs": 2899,
+  "countries": 91,
+  "papers": 242,
+  "patents": 1067,
+  "domestic_author_share": 0.32324510045226584,
+  "any_domestic_author": 0.5757157640565712,
+  "domestic_owner_share": 0.015235138553524203,
+  "owner_ci": [
+   0.005438371265982214,
+   0.025914963508773012
+  ],
+  "author_ci": [
+   0.20930273151863732,
+   0.4166858646204112
+  ]
+ },
+ "B_B_low": {
+  "pairs": 1342,
+  "countries": 42,
+  "papers": 94,
+  "patents": 622,
+  "domestic_author_share": 0.13623311038819289,
+  "any_domestic_author": 0.4284649776453055,
+  "domestic_owner_share": 0.0007451564828614009,
+  "owner_ci": [
+   0.0,
+   0.0024847396491660743
+  ],
+  "author_ci": [
+   0.047026921274117874,
+   0.227674473792228
+  ]
+ },
+ "B_B_other_without_US": {
+  "pairs": 1546,
+  "countries": 47,
+  "papers": 167,
+  "patents": 705,
+  "domestic_author_share": 0.4820586753364578,
+  "any_domestic_author": 0.7018111254851229,
+  "domestic_owner_share": 0.027921517895644673,
+  "owner_ci": [
+   0.010290779680925835,
+   0.04372818176284008
+  ],
+  "author_ci": [
+   0.3634075010180741,
+   0.5474698979608573
+  ]
+ },
+ "B_reuse_all": {
+  "pairs": 8021,
+  "countries": 92,
+  "papers": 766,
+  "patents": 2310,
+  "domestic_author_share": 0.16126823726461095,
+  "any_domestic_author": 0.24685201346465527,
+  "domestic_owner_share": 0.05558326060757178,
+  "owner_ci": [
+   0.006346806356639753,
+   0.15381170085360743
+  ],
+  "author_ci": [
+   0.0672858184765521,
+   0.25697997044586973
+  ]
+ },
+ "B_reuse_without_US": {
+  "pairs": 7582,
+  "countries": 91,
+  "papers": 732,
+  "patents": 2288,
+  "domestic_author_share": 0.1267375406116742,
+  "any_domestic_author": 0.21023476655236084,
+  "domestic_owner_share": 0.013035258946627977,
+  "owner_ci": [
+   0.0034168840463672146,
+   0.022010015605539893
+  ],
+  "author_ci": [
+   0.057323113496930256,
+   0.20757031944508295
+  ]
+ },
+ "B_reuse_low": {
+  "pairs": 2773,
+  "countries": 43,
+  "papers": 332,
+  "patents": 1020,
+  "domestic_author_share": 0.034054889138066986,
+  "any_domestic_author": 0.09304002884962134,
+  "domestic_owner_share": 0.0,
+  "owner_ci": [
+   0.0,
+   0.0
+  ],
+  "author_ci": [
+   0.00784264861686323,
+   0.06700358945956482
+  ]
+ },
+ "B_reuse_other_without_US": {
+  "pairs": 4735,
+  "countries": 46,
+  "papers": 539,
+  "patents": 1890,
+  "domestic_author_share": 0.17711587571102433,
+  "any_domestic_author": 0.2762407602956705,
+  "domestic_owner_share": 0.01981696585709257,
+  "owner_ci": [
+   0.00623228780008441,
+   0.035269883856335386
+  ],
+  "author_ci": [
+   0.0714904267016549,
+   0.27747773643148776
+  ]
+ },
+ "C_totals_pct": {
+  "records": {
+   "low": 26.4,
+   "other": 51.6,
+   "US": 20.7,
+   "unclassified": 1.3
+  },
+  "authorship": {
+   "US": 28.5,
+   "other": 61.2,
+   "low": 8.1,
+   "unclassified": 2.2
+  },
+  "patents": {
+   "US": 75.1,
+   "other": 24.3,
+   "low": 0.1,
+   "unclassified": 0.6
+  }
+ },
+ "C_totals_n": {
+  "records": 80466,
+  "authorship": 1559,
+  "patents": 1660
+ }
+}
