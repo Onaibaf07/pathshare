@@ -1,0 +1,94 @@
+{
+ "weeks": [
+  "2020_EW10",
+  "2020_EW48",
+  39
+ ],
+ "countries_product_stage": 196,
+ "countries_in_aggregate": 180,
+ "G_main": {
+  "n": 180,
+  "contributors": 163,
+  "median_days_by_quartile": {
+   "0": 113.0,
+   "1": 84.0,
+   "2": 82.0,
+   "3": 47.5,
+   "4": 83.0
+  },
+  "cox": {
+   "low": {
+    "exp(coef)": 0.3093,
+    "exp(coef) lower 95%": 0.2238,
+    "exp(coef) upper 95%": 0.4277,
+    "p": 0.0
+   },
+   "quartile_1": {
+    "exp(coef)": 2.2332,
+    "exp(coef) lower 95%": 1.2199,
+    "exp(coef) upper 95%": 4.0885,
+    "p": 0.0092
+   },
+   "quartile_2": {
+    "exp(coef)": 1.9886,
+    "exp(coef) lower 95%": 1.0871,
+    "exp(coef) upper 95%": 3.6377,
+    "p": 0.0257
+   },
+   "quartile_3": {
+    "exp(coef)": 2.6683,
+    "exp(coef) lower 95%": 1.4454,
+    "exp(coef) upper 95%": 4.926,
+    "p": 0.0017
+   },
+   "quartile_4": {
+    "exp(coef)": 2.1438,
+    "exp(coef) lower 95%": 1.1695,
+    "exp(coef) upper 95%": 3.9295,
+    "p": 0.0136
+   }
+  }
+ },
+ "open_same_countries": {
+  "n": 180,
+  "contributors": 67,
+  "cox": {
+   "low": {
+    "exp(coef)": 0.3214,
+    "exp(coef) lower 95%": 0.2317,
+    "exp(coef) upper 95%": 0.446,
+    "p": 0.0
+   },
+   "quartile_1": {
+    "exp(coef)": 1.1594,
+    "exp(coef) lower 95%": 0.6884,
+    "exp(coef) upper 95%": 1.9529,
+    "p": 0.5781
+   },
+   "quartile_2": {
+    "exp(coef)": 2.2622,
+    "exp(coef) lower 95%": 1.3213,
+    "exp(coef) upper 95%": 3.8732,
+    "p": 0.0029
+   },
+   "quartile_3": {
+    "exp(coef)": 2.1973,
+    "exp(coef) lower 95%": 1.285,
+    "exp(coef) upper 95%": 3.7573,
+    "p": 0.004
+   },
+   "quartile_4": {
+    "exp(coef)": 1.7491,
+    "exp(coef) lower 95%": 1.0248,
+    "exp(coef) upper 95%": 2.9855,
+    "p": 0.0404
+   }
+  }
+ },
+ "crosstab": {
+  "open_and_gisaid": 67,
+  "gisaid_only": 96,
+  "open_only": 0,
+  "neither": 17
+ }
+}

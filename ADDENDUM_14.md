@@ -24,3 +24,16 @@ The indicator is a share of cases sequenced, not a count of records released, an
 ## Code
 
 gisaid_sens.py is committed with this addendum, before it is run (MANIFEST_addendum14.sha256).
+
+## Results (added 22 December 2026, after the run; results6_gisaid_sens.json)
+
+Of the 196 countries of the product stage, 180 are in the aggregate (2020 weeks 10 to 48, 39 weeks). Through GISAID, 163 of them had sequenced at least one case by week 48; through the open databases, 67 had released at least one record by 30 November 2020. All 67 also appear as contributors in the aggregate: 67 countries contributed through both, 96 through GISAID only, none through the open databases only, and 17 through neither.
+
+| Contribution measure (180 countries, adjusted for income group) | Quartile 1 | Quartile 2 | Quartile 3 | Quartile 4 |
+|---|---|---|---|---|
+| Share of cases sequenced, GISAID-based aggregate (163 contributors, 17 without) | 2.23 (1.22 to 4.09) | 1.99 (1.09 to 3.64) | 2.67 (1.45 to 4.93) | 2.14 (1.17 to 3.93) |
+| Records in the open databases per million people (67 contributors, 113 without) | 1.16 (0.69 to 1.95) | 2.26 (1.32 to 3.87) | 2.20 (1.29 to 3.76) | 1.75 (1.02 to 2.99) |
+
+Hazard ratios of first vaccination against countries without contribution, with 95% intervals. Median days from 2 December 2020 to the first dose, GISAID-based measure: 113 (no contribution), 84, 82, 47.5 and 83 (quartiles 1 to 4).
+
+Reading, by the rule fixed above: the hazard ratios of the upper three quartiles remain above 1 with intervals that exclude 1, so the association is described as robust to sharing through GISAID. The reference group changes: with the GISAID-based measure it is 17 countries that had sequenced no case, against 113 countries without records in the open databases. Most countries that shared SARS-CoV-2 sequences in 2020 did so only through GISAID, so the open databases undercount contribution for this virus. The association remains descriptive and does not show that sharing brought vaccines sooner.
