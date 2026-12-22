@@ -1,4 +1,4 @@
-"""Addendum 9, section C1: benchmark of sequence papers against other virology papers.
+"""Addendum 9, section C1, with the control set of Addendum 10: benchmark of sequence papers against other virology papers.
 Unit: a citation from a US patent to a paper, for each country with authors on the paper. Outcome: that country's share of patent ownership."""
 import sys, os, json, time, pickle, collections, requests, numpy as np
 sys.path.insert(0, '../reg'); sys.path.insert(0, '.')
@@ -15,22 +15,24 @@ def get(path, params):
         except requests.RequestException: pass
         time.sleep(3 + 3 * k)
     raise RuntimeError('OpenAlex request failed: ' + path)
+JOURNALS = ('J Virol', 'Virology', 'J Gen Virol', 'Arch Virol', 'Virus Res', 'J Med Virol')
+QUERY = '(' + ' OR '.join(f'JOURNAL:"{j}"' for j in JOURNALS) + f') AND PUB_YEAR:[{Y0} TO {Y1}] AND SRC:MED'
 def fetch_control():
-    """All articles with primary topic in subfield Virology, 1995 to 2014. Resumable."""
+    """Addendum 10: articles of six virology journals, 1995 to 2014, from Europe PMC; author countries from OpenAlex by PMID (first page only). Resumable."""
+    import papers_small
     os.makedirs('bench', exist_ok=True)
-    sf = get('subfields/2406', {}); assert sf['display_name'] == 'Virology', sf['display_name']
-    if os.path.exists('bench/done'): return
-    cur = open('bench/cursor').read().strip() if os.path.exists('bench/cursor') else '*'; n = 0
-    with open('bench/works.jsonl', 'a') as f:
-        while cur:
-            j = get('works', {'filter': f'primary_topic.subfield.id:2406,type:article,publication_year:{Y0}-{Y1}', 'per-page': 200, 'cursor': cur, 'select': 'id,ids,publication_year,authorships'})
+    if not os.path.exists('bench/epmc.json'): json.dump(sorted({p['pmid'] for p in papers_small.epmc_papers(QUERY) if p['pmid']}), open('bench/epmc.json', 'w'))
+    pm = json.load(open('bench/epmc.json')); done = set()
+    if os.path.exists('bench/works_epmc.jsonl'): done = {json.loads(l)['q'] for l in open('bench/works_epmc.jsonl')}
+    todo = [p for p in pm if p not in done]
+    with open('bench/works_epmc.jsonl', 'a') as f:
+        for i in range(0, len(todo), 50):
+            b = todo[i:i + 50]; j = get('works', {'filter': 'pmid:' + '|'.join(b), 'per-page': 50, 'select': 'id,ids,publication_year,authorships'}); got = {}
             for w in j['results']:
-                au = [sorted({c for c in (a.get('countries') or [])}) for a in w.get('authorships') or []]
-                f.write(json.dumps({'w': w['id'].split('/')[-1].lstrip('W'), 'pmid': ((w.get('ids') or {}).get('pmid') or '').rstrip('/').split('/')[-1], 'y': w.get('publication_year'), 'au': au}) + '\n')
-            f.flush(); cur = j['meta'].get('next_cursor'); open('bench/cursor', 'w').write(cur or ''); n += len(j['results'])
-            if n % 20000 < 200: print('control works', n, 'of', j['meta'].get('count'), flush=True)
-            if not j['results']: break
-    open('bench/done', 'w').write('1')
+                got[((w.get('ids') or {}).get('pmid') or '').rstrip('/').split('/')[-1]] = {'w': w['id'].split('/')[-1].lstrip('W'), 'y': w.get('publication_year'), 'au': [sorted(set(a.get('countries') or [])) for a in w.get('authorships') or []]}
+            for p in b: f.write(json.dumps({'q': p, 'pmid': p, **got.get(p, {'w': None, 'y': None, 'au': []})}) + '\n')
+            f.flush()
+            if (i // 50) % 100 == 0: print('control lookups', i + len(b), 'of', len(todo), flush=True)
 def shares(au):
     """Fractional authorship by country: authors with a country only, as in build.authors."""
     au = [{sov(k, True) for k in a} for a in au if a]; s = collections.Counter()
@@ -47,10 +49,10 @@ def units():
     cites = []; own = {}; py = {}
     for tag in ('orig', 'rep'):
         c, o, y = pickle.load(open(f'pat_{tag}.pkl', 'rb')); cites += [(p, pat) for p, pat, _ in c if p in seq]; own.update(o); py.update(y)
-    ctrl = {}; seen = set()
-    for l in open('bench/works.jsonl'):
+    ctrl = {}; seen = set(); J = set(json.load(open('bench/epmc.json')))
+    for l in open('bench/works_epmc.jsonl'):
         w = json.loads(l)
-        if w['w'] in seen or w['pmid'] in linked or not w['y'] or not (Y0 <= w['y'] <= Y1): continue
+        if not w['w'] or w['w'] in seen or w['pmid'] in linked or not w['y'] or not (Y0 <= w['y'] <= Y1): continue
         seen.add(w['w']); s = shares(w['au'])
         if s: ctrl[w['w']] = (w['y'], s)
     cc, _ = pt.citations({k: k for k in ctrl}, 5); cc = [(p, pat) for p, pat, _ in cc]; P = {pat for _, pat in cc} - set(own)
@@ -61,8 +63,8 @@ def units():
             y, s = src[p]; cs = [sov(o, True) for o in own.get(pat, []) if o]
             if not cs or not py.get(pat) or not (y <= py[pat] <= y + 10): continue
             pats[arm][pat] = cs
-            for c, a in s.items(): rows.append((c, arm, (y - Y0) // 5, a, cs.count(c) / len(cs), pat))
-    return rows, pats, len(seq), len(ctrl)
+            for c, a in s.items(): rows.append((c, arm, (y - Y0) // 5, a, cs.count(c) / len(cs), pat, arm == 0 or p in J))
+    return rows, pats, len(seq), len(ctrl), len(seq.keys() & J)
 def test(rows):
     """Sequence minus control in mean ownership share; control weighted to the sequence units over year bin and authorship third."""
     S = [r for r in rows if r[1] == 1]; C = [r for r in rows if r[1] == 0]
@@ -78,7 +80,9 @@ def test(rows):
         if not n: return None
         ms = sum(x[2] for x in L if x[0] == 1 and x[1] in ok) / n; mc = sum(x[2] * ns[x[1]] / nc[x[1]] for x in L if x[0] == 0 and x[1] in ok) / n
         return (ms, mc, n, sum(ns.values())) if parts else ms - mc
-    ks = sorted(cl); ms, mc, n, nall = stat([cl[k] for k in ks], True); rng = np.random.default_rng(SEED); d = []
+    ks = sorted(cl); full = stat([cl[k] for k in ks], True)
+    if full is None: return {**base, 'not_estimable': True, 'reason': 'no cell with units in both arms'}
+    ms, mc, n, nall = full; rng = np.random.default_rng(SEED); d = []
     for _ in range(NBOOT):
         s = stat([cl[ks[i]] for i in rng.integers(0, len(ks), len(ks))])
         if s is not None: d.append(s)
@@ -88,14 +92,15 @@ def test(rows):
             'mean_authorship_sequence': float(np.mean([r[3] for r in S])), 'mean_authorship_control': float(np.mean([r[3] for r in C])),
             'control_unweighted_mean': float(np.mean([r[4] for r in C])), 'reading': 'additional gap' if hi < 0 else ('advantage' if lo > 0 else 'no evidence of a difference')}
 def run():
-    fetch_control(); low = cv.wb()[0]; G = grp(low); rows, pats, nseq, nctrl = units()
+    fetch_control(); low = cv.wb()[0]; G = grp(low); rows, pats, nseq, nctrl, nseqj = units()
     def own_pct(P):
         t = collections.Counter()
         for cs in P.values():
             for c in cs: t[G(c)] += 1 / len(cs)
         return {k: round(100 * x / sum(t.values()), 2) for k, x in t.items()} if t else {}
-    OUT = {'sequence_papers': nseq, 'control_papers': nctrl, 'patents_sequence': len(pats[1]), 'patents_control': len(pats[0]),
+    OUT = {'sequence_papers': nseq, 'sequence_papers_in_the_six_journals': nseqj, 'control_papers': nctrl, 'patents_sequence': len(pats[1]), 'patents_control': len(pats[0]),
            'ownership_pct_sequence': own_pct(pats[1]), 'ownership_pct_control': own_pct(pats[0]),
-           'B1': test([r for r in rows if G(r[0]) == 'L']), 'B2': test([r for r in rows if G(r[0]) == 'O'])}
+           'B1': test([r for r in rows if G(r[0]) == 'L']), 'B2': test([r for r in rows if G(r[0]) == 'O']),
+           'B1_same_journals': test([r for r in rows if G(r[0]) == 'L' and r[6]]), 'B2_same_journals': test([r for r in rows if G(r[0]) == 'O' and r[6]])}
     json.dump(OUT, open('results3_benchmark.json', 'w'), indent=1); return OUT
 if __name__ == '__main__': print(json.dumps(run(), indent=1))
