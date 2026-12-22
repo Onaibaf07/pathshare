@@ -1,0 +1,70 @@
+{
+ "set": "rep",
+ "office": "EP",
+ "citations_all": 964,
+ "patents_all": 533,
+ "patents_with_owner_country": 533,
+ "patents_with_proprietor": 264,
+ "totals": {
+  "records": 27319,
+  "papers": 715,
+  "patents": 21,
+  "records_pct": {
+   "US": 17.77,
+   "O": 67.36,
+   "L": 14.07,
+   "NA": 0.79
+  },
+  "authorship_pct": {
+   "US": 18.53,
+   "O": 72.33,
+   "L": 8.02,
+   "NA": 1.13
+  },
+  "patents_pct": {
+   "O": 73.81,
+   "US": 26.19
+  }
+ },
+ "R2": {
+  "pairs": 42,
+  "papers": 4,
+  "patents": 16,
+  "countries": 13,
+  "author_share": 0.023809523809523808,
+  "owner_share": 0.0,
+  "not_estimable": true
+ },
+ "R3": {
+  "pairs": 72,
+  "papers": 16,
+  "patents": 32,
+  "countries": 12,
+  "author_share": 0.20045194003527336,
+  "owner_share": 0.020833333333333332,
+  "estimate": 0.17961860670194005,
+  "ci": [
+   0.0699570640913683,
+   0.39358543246107414
+  ],
+  "p": 0.0009995002498750624,
+  "author_ci": [
+   0.07805639301175014,
+   0.4369599843004097
+  ],
+  "owner_ci": [
+   0.0,
+   0.057692307692307696
+  ]
+ },
+ "R1": {
+  "not_estimable": true,
+  "patents": 21,
+  "countries": 140
+ },
+ "holm": {
+  "R1": 1.0,
+  "R2": 1.0,
+  "R3": 0.0029985007496251873
+ }
+}
