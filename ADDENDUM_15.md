@@ -29,3 +29,29 @@ The results first run, for all six settings. No corrected row, count or estimate
 ## Code
 
 analysis3.py (MANIFEST_addendum15.sha256).
+
+## Results (added 22 December 2026, after the run; results7_pairs.json)
+
+In every setting the distinct patents of the corrected rows equal the patents of the totals (655, 517, 98, 27, 84 and 21), and R1 reproduces the earlier value. Estimates are differences of shares with 95% intervals; then countries and distinct patents of the test; Holm-adjusted P values in brackets.
+
+| Setting | R1 | R2 (group L) | R3 (group O) |
+|---|---|---|---|
+| United States patents, original viruses, first publication | 0.26 (0.10 to 0.55); 153 countries, 655 patents [0.003] | 0.15 (0.05 to 0.25); 38, 336 [0.003] | 0.52 (0.34 to 0.62); 42, 408 [0.003] |
+| United States patents, replication viruses, first publication | 0.14 (0.07 to 0.28); 140, 98 [0.003] | 0.02 (0.00 to 0.04); 16, 45 [0.72] | 0.09 (0.04 to 0.21); 18, 73 [0.003] |
+| United States patents, original viruses, confirmed reuse | 0.26 (0.10 to 0.55); 153, 517 [0.003] | 0.08 (0.00 to 0.20); 24, 202 [0.082] | 0.09 (0.00 to 0.20); 24, 388 [0.082] |
+| United States patents, replication viruses, confirmed reuse | not estimable (27 patents) | not estimable (8 countries, 6 patents) | not estimable (16 countries, 23 patents) |
+| European patents, original viruses, first publication | 0.26 (0.10 to 0.55); 153, 84 [0.003] | 0.19 (0.04 to 0.32); 23, 52 [0.003] | 0.42 (0.22 to 0.54); 31, 40 [0.003] |
+| European patents, replication viruses, first publication | not estimable (21 patents) | not estimable (13 countries, 5 patents) | not estimable (9 countries, 16 patents) |
+
+Mean shares in the rows (authorship of the cited paper against ownership of the citing patent, held in the country of collection). Original viruses, United States patents: group L 15.5% (5.5 to 25.3) against 0.15% (0 to 0.49), 681 rows; group O 55.7% (37.2 to 65.1) against 4.0% (1.2 to 6.5), 772 rows. Replication viruses: group L 1.5% against 0%, 131 rows; group O 10.3% against 1.3%, 189 rows. European patents, original viruses: group L 19.0% against 0%; group O 44.9% against 3.1%.
+
+Reading, by the rule fixed above.
+
+- Replication viruses, the confirmatory tests of Addendum 8: R1 and R3 replicated; R2 did not (the estimate is positive but the interval reaches zero). The count is the same as first reported, two of three. In the rows of R2, countries of group L hold 1.5% of the authorship of the cited papers, so there is little to lose between paper and patent.
+- Original viruses, first publication: the three differences hold with United States and with European patents.
+- Original viruses, confirmed reuse: R1 holds; R2 and R3 are positive but do not pass the Holm correction (adjusted P = 0.082 for both). As first run, without the cohort and follow-up rules, both had passed. The statement that the comparisons hold when text-mined links are restricted to confirmed reuse is withdrawn for R2 and R3.
+- Replication viruses with confirmed reuse, and replication viruses with European patents: no test is estimable. As first run, R3 had been reported as estimable in both (67 and 32 patents); under the rule it is not.
+
+Sensitivity analyses. With one row per country and patent the estimates change by at most 0.03 and no reading changes. With rows restricted to papers within the publication window, no reading changes for first-publication links; for confirmed reuse in the original viruses R3 falls to 0.06 (−0.00 to 0.15).
+
+Fig. 1b of the manuscript is redrawn from the corrected rows of the first setting, with intervals from 2,000 resamples.

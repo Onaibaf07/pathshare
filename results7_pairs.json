@@ -1,0 +1,905 @@
+{
+ "us_orig_B": {
+  "totals": {
+   "records": 80466,
+   "papers": 942,
+   "patents": 655,
+   "records_pct": {
+    "L": 26.43,
+    "O": 51.59,
+    "US": 20.67,
+    "NA": 1.3
+   },
+   "authorship_pct": {
+    "O": 68.61,
+    "L": 13.58,
+    "US": 16.44,
+    "NA": 1.37
+   },
+   "patents_pct": {
+    "US": 78.85,
+    "O": 20.72,
+    "L": 0.13,
+    "NA": 0.31
+   }
+  },
+  "R1": {
+   "estimate": 0.2630132721173971,
+   "ci": [
+    0.1038024536800772,
+    0.5455060848772687
+   ],
+   "p": 0.0009995002498750624,
+   "countries": 153
+  },
+  "patents_in_all_rows": 655,
+  "R2": {
+   "pairs": 681,
+   "papers": 67,
+   "patents": 336,
+   "countries": 38,
+   "author_share": 0.15472146179080706,
+   "owner_share": 0.0014684287812041115,
+   "estimate": 0.15325303300960294,
+   "ci": [
+    0.05242554604012289,
+    0.2522511007196556
+   ],
+   "p": 0.0009995002498750624,
+   "author_ci": [
+    0.05509276503871896,
+    0.2532753958809347
+   ],
+   "owner_ci": [
+    0.0,
+    0.004891488537606808
+   ]
+  },
+  "R3": {
+   "pairs": 772,
+   "papers": 120,
+   "patents": 408,
+   "countries": 42,
+   "author_share": 0.5570989902142227,
+   "owner_share": 0.03950777202072539,
+   "estimate": 0.5175912181934973,
+   "ci": [
+    0.34468091709214055,
+    0.6156370143475361
+   ],
+   "p": 0.0009995002498750624,
+   "author_ci": [
+    0.37157577005782866,
+    0.6508202190535084
+   ],
+   "owner_ci": [
+    0.011587153255951211,
+    0.06522017599227711
+   ]
+  },
+  "holm": {
+   "R1": 0.0029985007496251873,
+   "R2": 0.0029985007496251873,
+   "R3": 0.0029985007496251873
+  },
+  "replicated": {
+   "R1": true,
+   "R2": true,
+   "R3": true
+  },
+  "sensitivity": {
+   "R2_one_row_per_patent": {
+    "pairs": 618,
+    "papers": 1,
+    "patents": 336,
+    "countries": 38,
+    "author_share": 0.14035792467956845,
+    "owner_share": 0.0008090614886731392,
+    "estimate": 0.13954886319089532,
+    "ci": [
+     0.0527431280051251,
+     0.2330537023200704
+    ],
+    "p": 0.0009995002498750624,
+    "author_ci": [
+     0.05377046324887421,
+     0.233795469491589
+    ],
+    "owner_ci": [
+     0.0,
+     0.002649035873914773
+    ]
+   },
+   "R3_one_row_per_patent": {
+    "pairs": 677,
+    "papers": 1,
+    "patents": 408,
+    "countries": 42,
+    "author_share": 0.5430620168101105,
+    "owner_share": 0.03766617429837518,
+    "estimate": 0.5053958425117353,
+    "ci": [
+     0.33066169240543103,
+     0.6107758521002626
+    ],
+    "p": 0.0009995002498750624,
+    "author_ci": [
+     0.35844446096505433,
+     0.6456344727567348
+    ],
+    "owner_ci": [
+     0.008757537289749286,
+     0.06547300090632999
+    ]
+   },
+   "R2_paper_window": {
+    "pairs": 606,
+    "papers": 62,
+    "patents": 296,
+    "countries": 37,
+    "author_share": 0.17157826170074378,
+    "owner_share": 0.0016501650165016502,
+    "estimate": 0.1699280966842421,
+    "ci": [
+     0.057290182929564046,
+     0.27441964397679597
+    ],
+    "p": 0.0009995002498750624,
+    "author_ci": [
+     0.05947329437801375,
+     0.2755588492575019
+    ],
+    "owner_ci": [
+     0.0,
+     0.005474953878238547
+    ]
+   },
+   "R3_paper_window": {
+    "pairs": 735,
+    "papers": 118,
+    "patents": 388,
+    "countries": 42,
+    "author_share": 0.5817420686331699,
+    "owner_share": 0.04149659863945578,
+    "estimate": 0.5402454699937141,
+    "ci": [
+     0.3433680091426907,
+     0.630443925412215
+    ],
+    "p": 0.0009995002498750624,
+    "author_ci": [
+     0.37038238919578215,
+     0.6761879297511404
+    ],
+    "owner_ci": [
+     0.011686314201794078,
+     0.06789432823313364
+    ]
+   }
+  }
+ },
+ "us_orig_confirmed": {
+  "totals": {
+   "records": 80466,
+   "papers": 694,
+   "patents": 517,
+   "records_pct": {
+    "L": 26.43,
+    "O": 51.59,
+    "US": 20.67,
+    "NA": 1.3
+   },
+   "authorship_pct": {
+    "O": 64.07,
+    "L": 7.27,
+    "US": 26.12,
+    "NA": 2.54
+   },
+   "patents_pct": {
+    "US": 73.46,
+    "O": 26.05,
+    "L": 0.1,
+    "NA": 0.39
+   }
+  },
+  "R1": {
+   "estimate": 0.26331841876004575,
+   "ci": [
+    0.10468547274572235,
+    0.5461110651407696
+   ],
+   "p": 0.0009995002498750624,
+   "countries": 153
+  },
+  "patents_in_all_rows": 517,
+  "R2": {
+   "pairs": 325,
+   "papers": 72,
+   "patents": 202,
+   "countries": 24,
+   "author_share": 0.0774020850943928,
+   "owner_share": 0.0,
+   "estimate": 0.07740208509439278,
+   "ci": [
+    0.0,
+    0.20066408141141948
+   ],
+   "p": 0.062,
+   "author_ci": [
+    0.0,
+    0.20066408141141948
+   ],
+   "owner_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "R3": {
+   "pairs": 657,
+   "papers": 103,
+   "patents": 388,
+   "countries": 24,
+   "author_share": 0.12105405164765896,
+   "owner_share": 0.030441400304414,
+   "estimate": 0.09061265134324496,
+   "ci": [
+    0.002143427008563416,
+    0.19501062125543828
+   ],
+   "p": 0.041,
+   "author_ci": [
+    0.029687010949579637,
+    0.21759927062461523
+   ],
+   "owner_ci": [
+    0.0030287294308065822,
+    0.08263103981715049
+   ]
+  },
+  "holm": {
+   "R1": 0.0029985007496251873,
+   "R2": 0.082,
+   "R3": 0.082
+  },
+  "replicated": {
+   "R1": true,
+   "R2": false,
+   "R3": false
+  },
+  "sensitivity": {
+   "R2_one_row_per_patent": {
+    "pairs": 290,
+    "papers": 1,
+    "patents": 202,
+    "countries": 24,
+    "author_share": 0.0845111784766957,
+    "owner_share": 0.0,
+    "estimate": 0.0845111784766957,
+    "ci": [
+     0.0,
+     0.209030552844383
+    ],
+    "p": 0.062,
+    "author_ci": [
+     0.0,
+     0.209030552844383
+    ],
+    "owner_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "R3_one_row_per_patent": {
+    "pairs": 582,
+    "papers": 1,
+    "patents": 388,
+    "countries": 24,
+    "author_share": 0.11533345663500302,
+    "owner_share": 0.027491408934707903,
+    "estimate": 0.08784204770029512,
+    "ci": [
+     0.0018093852238018544,
+     0.1880252179213805
+    ],
+    "p": 0.042,
+    "author_ci": [
+     0.02998085430959713,
+     0.20902125565345692
+    ],
+    "owner_ci": [
+     0.0032878820033955857,
+     0.0696306921675774
+    ]
+   },
+   "R2_paper_window": {
+    "pairs": 288,
+    "papers": 61,
+    "patents": 181,
+    "countries": 24,
+    "author_share": 0.08569266381766383,
+    "owner_share": 0.0,
+    "estimate": 0.08569266381766381,
+    "ci": [
+     0.0,
+     0.2246522781929444
+    ],
+    "p": 0.062,
+    "author_ci": [
+     0.0,
+     0.2246522781929444
+    ],
+    "owner_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "R3_paper_window": {
+    "pairs": 523,
+    "papers": 83,
+    "patents": 309,
+    "countries": 24,
+    "author_share": 0.0955909185354692,
+    "owner_share": 0.03441682600382409,
+    "estimate": 0.061174092531645116,
+    "ci": [
+     -0.0006478092602169223,
+     0.15350731099946985
+    ],
+    "p": 0.055,
+    "author_ci": [
+     0.0280154498805067,
+     0.18402684213596618
+    ],
+    "owner_ci": [
+     0.0030766871165644172,
+     0.09288882250206819
+    ]
+   }
+  }
+ },
+ "us_rep_B": {
+  "totals": {
+   "records": 27319,
+   "papers": 715,
+   "patents": 98,
+   "records_pct": {
+    "US": 17.77,
+    "O": 67.36,
+    "L": 14.07,
+    "NA": 0.79
+   },
+   "authorship_pct": {
+    "US": 18.53,
+    "O": 72.33,
+    "L": 8.02,
+    "NA": 1.13
+   },
+   "patents_pct": {
+    "US": 72.45,
+    "O": 27.55
+   }
+  },
+  "R1": {
+   "estimate": 0.14074453676928145,
+   "ci": [
+    0.06807281289869983,
+    0.2808525441330726
+   ],
+   "p": 0.0009995002498750624,
+   "countries": 140
+  },
+  "patents_in_all_rows": 98,
+  "R2": {
+   "pairs": 131,
+   "papers": 10,
+   "patents": 45,
+   "countries": 16,
+   "author_share": 0.015267175572519083,
+   "owner_share": 0.0,
+   "estimate": 0.015267175572519083,
+   "ci": [
+    0.0,
+    0.03680981595092025
+   ],
+   "p": 0.719,
+   "author_ci": [
+    0.0,
+    0.03680981595092025
+   ],
+   "owner_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "R3": {
+   "pairs": 189,
+   "papers": 23,
+   "patents": 73,
+   "countries": 18,
+   "author_share": 0.10339506172839505,
+   "owner_share": 0.013227513227513227,
+   "estimate": 0.09016754850088182,
+   "ci": [
+    0.03950593048481418,
+    0.2115494791666666
+   ],
+   "p": 0.0009995002498750624,
+   "author_ci": [
+    0.043230195653559365,
+    0.24323250829646015
+   ],
+   "owner_ci": [
+    0.0,
+    0.04054054054054054
+   ]
+  },
+  "holm": {
+   "R1": 0.0029985007496251873,
+   "R2": 0.719,
+   "R3": 0.0029985007496251873
+  },
+  "replicated": {
+   "R1": true,
+   "R2": false,
+   "R3": true
+  },
+  "sensitivity": {
+   "R2_one_row_per_patent": {
+    "pairs": 131,
+    "papers": 1,
+    "patents": 45,
+    "countries": 16,
+    "author_share": 0.015267175572519083,
+    "owner_share": 0.0,
+    "estimate": 0.015267175572519083,
+    "ci": [
+     0.0,
+     0.03680981595092025
+    ],
+    "p": 0.719,
+    "author_ci": [
+     0.0,
+     0.03680981595092025
+    ],
+    "owner_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "R3_one_row_per_patent": {
+    "pairs": 176,
+    "papers": 1,
+    "patents": 73,
+    "countries": 18,
+    "author_share": 0.10440340909090909,
+    "owner_share": 0.014204545454545454,
+    "estimate": 0.09019886363636363,
+    "ci": [
+     0.03663973182239963,
+     0.21644631410256404
+    ],
+    "p": 0.0009995002498750624,
+    "author_ci": [
+     0.03957117176588687,
+     0.24548143614851076
+    ],
+    "owner_ci": [
+     0.0,
+     0.04268728222996514
+    ]
+   },
+   "R2_paper_window": {
+    "pairs": 130,
+    "papers": 10,
+    "patents": 44,
+    "countries": 16,
+    "author_share": 0.015384615384615385,
+    "owner_share": 0.0,
+    "estimate": 0.015384615384615385,
+    "ci": [
+     0.0,
+     0.037037037037037035
+    ],
+    "p": 0.719,
+    "author_ci": [
+     0.0,
+     0.037037037037037035
+    ],
+    "owner_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "R3_paper_window": {
+    "pairs": 184,
+    "papers": 22,
+    "patents": 68,
+    "countries": 17,
+    "author_share": 0.08718297101449274,
+    "owner_share": 0.01358695652173913,
+    "estimate": 0.0735960144927536,
+    "ci": [
+     0.03722343688813471,
+     0.1688216490299818
+    ],
+    "p": 0.0009995002498750624,
+    "author_ci": [
+     0.04165614478114479,
+     0.2128017526455026
+    ],
+    "owner_ci": [
+     0.0,
+     0.046052631578947366
+    ]
+   }
+  }
+ },
+ "us_rep_confirmed": {
+  "totals": {
+   "records": 27319,
+   "papers": 313,
+   "patents": 27,
+   "records_pct": {
+    "US": 17.77,
+    "O": 67.36,
+    "L": 14.07,
+    "NA": 0.79
+   },
+   "authorship_pct": {
+    "O": 66.38,
+    "US": 23.01,
+    "L": 9.67,
+    "NA": 0.94
+   },
+   "patents_pct": {
+    "US": 72.22,
+    "O": 27.78
+   }
+  },
+  "R1": {
+   "not_estimable": true,
+   "patents": 27,
+   "countries": 140
+  },
+  "patents_in_all_rows": 27,
+  "R2": {
+   "pairs": 9,
+   "papers": 6,
+   "patents": 6,
+   "countries": 8,
+   "author_share": 0.0,
+   "owner_share": 0.0,
+   "not_estimable": true
+  },
+  "R3": {
+   "pairs": 38,
+   "papers": 14,
+   "patents": 23,
+   "countries": 16,
+   "author_share": 0.13742690058479531,
+   "owner_share": 0.0,
+   "not_estimable": true
+  },
+  "holm": {
+   "R1": 1.0,
+   "R2": 1.0,
+   "R3": 1.0
+  },
+  "replicated": {
+   "R1": false,
+   "R2": false,
+   "R3": false
+  },
+  "sensitivity": {
+   "R2_one_row_per_patent": {
+    "pairs": 9,
+    "papers": 1,
+    "patents": 6,
+    "countries": 8,
+    "author_share": 0.0,
+    "owner_share": 0.0,
+    "not_estimable": true
+   },
+   "R3_one_row_per_patent": {
+    "pairs": 37,
+    "papers": 1,
+    "patents": 23,
+    "countries": 16,
+    "author_share": 0.12762762762762764,
+    "owner_share": 0.0,
+    "not_estimable": true
+   },
+   "R2_paper_window": {
+    "pairs": 8,
+    "papers": 5,
+    "patents": 5,
+    "countries": 8,
+    "author_share": 0.0,
+    "owner_share": 0.0,
+    "not_estimable": true
+   },
+   "R3_paper_window": {
+    "pairs": 38,
+    "papers": 14,
+    "patents": 23,
+    "countries": 16,
+    "author_share": 0.13742690058479531,
+    "owner_share": 0.0,
+    "not_estimable": true
+   }
+  }
+ },
+ "ep_orig_B": {
+  "totals": {
+   "records": 80466,
+   "papers": 942,
+   "patents": 84,
+   "records_pct": {
+    "L": 26.43,
+    "O": 51.59,
+    "US": 20.67,
+    "NA": 1.3
+   },
+   "authorship_pct": {
+    "O": 68.61,
+    "L": 13.58,
+    "US": 16.44,
+    "NA": 1.37
+   },
+   "patents_pct": {
+    "US": 50.4,
+    "O": 48.41,
+    "NA": 1.19
+   }
+  },
+  "R1": {
+   "estimate": 0.26428553674844035,
+   "ci": [
+    0.10468547274572235,
+    0.5475100175081312
+   ],
+   "p": 0.0009995002498750624,
+   "countries": 153
+  },
+  "patents_in_all_rows": 84,
+  "R2": {
+   "pairs": 93,
+   "papers": 26,
+   "patents": 52,
+   "countries": 23,
+   "author_share": 0.18948688706753225,
+   "owner_share": 0.0,
+   "estimate": 0.18948688706753222,
+   "ci": [
+    0.03786718933521259,
+    0.32072961253220994
+   ],
+   "p": 0.0009995002498750624,
+   "author_ci": [
+    0.03786718933521259,
+    0.32072961253220994
+   ],
+   "owner_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "R3": {
+   "pairs": 80,
+   "papers": 32,
+   "patents": 40,
+   "countries": 31,
+   "author_share": 0.4493398890381649,
+   "owner_share": 0.03125,
+   "estimate": 0.41808988903816485,
+   "ci": [
+    0.21669421056623808,
+    0.538382508281803
+   ],
+   "p": 0.0009995002498750624,
+   "author_ci": [
+    0.24947198143837293,
+    0.565145871976049
+   ],
+   "owner_ci": [
+    0.0,
+    0.07758620689655173
+   ]
+  },
+  "holm": {
+   "R1": 0.0029985007496251873,
+   "R2": 0.0029985007496251873,
+   "R3": 0.0029985007496251873
+  },
+  "replicated": {
+   "R1": true,
+   "R2": true,
+   "R3": true
+  },
+  "sensitivity": {
+   "R2_one_row_per_patent": {
+    "pairs": 89,
+    "papers": 1,
+    "patents": 52,
+    "countries": 23,
+    "author_share": 0.1649165051552692,
+    "owner_share": 0.0,
+    "estimate": 0.1649165051552692,
+    "ci": [
+     0.03786718933521259,
+     0.2816225277236214
+    ],
+    "p": 0.0009995002498750624,
+    "author_ci": [
+     0.03786718933521259,
+     0.2816225277236214
+    ],
+    "owner_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "R3_one_row_per_patent": {
+    "pairs": 74,
+    "papers": 1,
+    "patents": 40,
+    "countries": 31,
+    "author_share": 0.42621954971092907,
+    "owner_share": 0.033783783783783786,
+    "estimate": 0.3924357659271453,
+    "ci": [
+     0.19150721500721501,
+     0.5246312839231074
+    ],
+    "p": 0.0009995002498750624,
+    "author_ci": [
+     0.21973225368958954,
+     0.5476252592567673
+    ],
+    "owner_ci": [
+     0.0,
+     0.0851063829787234
+    ]
+   },
+   "R2_paper_window": {
+    "pairs": 86,
+    "papers": 23,
+    "patents": 46,
+    "countries": 23,
+    "author_share": 0.2016802641802642,
+    "owner_share": 0.0,
+    "estimate": 0.20168026418026416,
+    "ci": [
+     0.038550966943445765,
+     0.3327360463610463
+    ],
+    "p": 0.0009995002498750624,
+    "author_ci": [
+     0.038550966943445765,
+     0.3327360463610463
+    ],
+    "owner_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "R3_paper_window": {
+    "pairs": 80,
+    "papers": 32,
+    "patents": 40,
+    "countries": 31,
+    "author_share": 0.4493398890381649,
+    "owner_share": 0.03125,
+    "estimate": 0.41808988903816485,
+    "ci": [
+     0.21669421056623808,
+     0.538382508281803
+    ],
+    "p": 0.0009995002498750624,
+    "author_ci": [
+     0.24947198143837293,
+     0.565145871976049
+    ],
+    "owner_ci": [
+     0.0,
+     0.07758620689655173
+    ]
+   }
+  }
+ },
+ "ep_rep_B": {
+  "totals": {
+   "records": 27319,
+   "papers": 715,
+   "patents": 21,
+   "records_pct": {
+    "US": 17.77,
+    "O": 67.36,
+    "L": 14.07,
+    "NA": 0.79
+   },
+   "authorship_pct": {
+    "US": 18.53,
+    "O": 72.33,
+    "L": 8.02,
+    "NA": 1.13
+   },
+   "patents_pct": {
+    "O": 73.81,
+    "US": 26.19
+   }
+  },
+  "R1": {
+   "not_estimable": true,
+   "patents": 21,
+   "countries": 140
+  },
+  "patents_in_all_rows": 21,
+  "R2": {
+   "pairs": 15,
+   "papers": 4,
+   "patents": 5,
+   "countries": 13,
+   "author_share": 0.03333333333333333,
+   "owner_share": 0.0,
+   "not_estimable": true
+  },
+  "R3": {
+   "pairs": 26,
+   "papers": 11,
+   "patents": 16,
+   "countries": 9,
+   "author_share": 0.39758852258852256,
+   "owner_share": 0.057692307692307696,
+   "not_estimable": true
+  },
+  "holm": {
+   "R1": 1.0,
+   "R2": 1.0,
+   "R3": 1.0
+  },
+  "replicated": {
+   "R1": false,
+   "R2": false,
+   "R3": false
+  },
+  "sensitivity": {
+   "R2_one_row_per_patent": {
+    "pairs": 15,
+    "papers": 1,
+    "patents": 5,
+    "countries": 13,
+    "author_share": 0.03333333333333333,
+    "owner_share": 0.0,
+    "not_estimable": true
+   },
+   "R3_one_row_per_patent": {
+    "pairs": 24,
+    "papers": 1,
+    "patents": 16,
+    "countries": 9,
+    "author_share": 0.3890542328042328,
+    "owner_share": 0.0625,
+    "not_estimable": true
+   },
+   "R2_paper_window": {
+    "pairs": 15,
+    "papers": 4,
+    "patents": 5,
+    "countries": 13,
+    "author_share": 0.03333333333333333,
+    "owner_share": 0.0,
+    "not_estimable": true
+   },
+   "R3_paper_window": {
+    "pairs": 23,
+    "papers": 11,
+    "patents": 13,
+    "countries": 9,
+    "author_share": 0.35162180814354727,
+    "owner_share": 0.06521739130434782,
+    "not_estimable": true
+   }
+  }
+ }
+}
