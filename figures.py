@@ -9,23 +9,24 @@ import json, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt,
 apply_figure_style(sizes=(9,8,7)); J=lambda f:json.load(open(f)); R,Q,X,Y,P=J('results_B.json'),J('results_reuse.json'),J('exploratory_B.json'),J('exploratory_reuse.json'),J('results_product.json')
 C={'low':'#B4441A','other':'#7C93A6','US':'#2F4858'}
 def save(f,n,w=7.2): f.savefig(f'figs/{n}.png'); check_figure(f,f'figs/{n}.png',final_width_in=w,min_pt=7,pictures=False); plt.close(f)
-# Fig 1
+# Fig 1 (Addendum 15: panel a from the totals, panel b from the corrected rows of results7_pairs.json)
+D1=J('results7_pairs.json')['us_orig_B']; T1=D1['totals']
 f,(a,b)=plt.subplots(1,2,figsize=(6.9,2.9),gridspec_kw=dict(wspace=.42,width_ratios=[1.15,1]))
-st=['records','authorship','patents']; left=np.zeros(3); T=X['C_totals_pct']; y=[2,1,0]
-for g,l in (('low','Low and lower-middle income'),('other','Upper-middle and high income, except US'),('US','United States')):
-    v=np.array([T[s].get(g,0) for s in st]); a.barh(y,v,left=left,color=C[g],height=.55,label=l)
+st=['records_pct','authorship_pct','patents_pct']; left=np.zeros(3); y=[2,1,0]; CC={'L':C['low'],'O':C['other'],'US':C['US']}
+for g,l in (('L','Low and lower-middle income'),('O','Upper-middle and high income, except US'),('US','United States')):
+    v=np.array([T1[s_].get(g,0) for s_ in st]); a.barh(y,v,left=left,color=CC[g],height=.55,label=l)
     for k in range(3):
-        if v[k]>5: a.text(left[k]+v[k]/2,y[k],f'{v[k]:.0f}',ha='center',va='center',color='black' if g=='other' else 'white',fontsize=8)
+        if v[k]>5: a.text(left[k]+v[k]/2,y[k],f'{v[k]:.0f}',ha='center',va='center',color='black' if g=='O' else 'white',fontsize=8)
     left+=v
-a.annotate('0.1',(0.1,.0),(3,-.42),fontsize=8,color=C['low'])
+a.annotate('0.1',(0.1,.0),(3,-.42),fontsize=8,color=CC['L'])
 a.set_yticks(y,['Sequence\nrecords','Paper\nauthorship','US patent\nownership']); a.set_xlabel('Share of total (%)'); a.set_xlim(0,101); a.set_ylim(-.6,2.5); a.legend(loc='lower left',bbox_to_anchor=(-.02,1.02),fontsize=7); panel_letter(a,'a',dx=-.3,dy=1.3)
-for k,(g,c) in enumerate((('low','low'),('other_without_US','other'))):
-    d=X[f'B_B_{g}']
-    for x0,s,ci in ((0,'domestic_author_share','author_ci'),(1,'domestic_owner_share','owner_ci')):
-        m=100*d[s]; l,h=[100*z for z in d[ci]]; b.errorbar(x0+(k-.5)*.16,m,yerr=[[m-l],[h-m]],fmt='os'[k],color=C[c],ms=5,capsize=2.5,lw=1.2)
-    b.plot([(k-.5)*.16,1+(k-.5)*.16],[100*d['domestic_author_share'],100*d['domestic_owner_share']],color=C[c],lw=1)
-b.legend(handles=[plt.Line2D([],[],marker='o',color=C['low'],ms=5,lw=1,label='Low and lower-middle income'),plt.Line2D([],[],marker='s',color=C['other'],ms=5,lw=1,label='Upper-middle and high income, except US')],loc='lower left',bbox_to_anchor=(-.02,1.02),fontsize=7)
-b.set_xticks([0,1],['Authorship of\nthe cited paper','Ownership of\nthe citing patent']); b.set_xlim(-.4,1.3); b.set_ylim(-2,63); b.set_ylabel('Share held in the country\nof collection (%)'); panel_letter(b,'b',dx=-.3,dy=1.3)
+for k,(t,g) in enumerate((('R2','L'),('R3','O'))):
+    d=D1[t]
+    for x0,s_,ci in ((0,'author_share','author_ci'),(1,'owner_share','owner_ci')):
+        m=100*d[s_]; l,h=[100*z for z in d[ci]]; b.errorbar(x0+(k-.5)*.16,m,yerr=[[m-l],[h-m]],fmt='os'[k],color=CC[g],ms=5,capsize=2.5,lw=1.2)
+    b.plot([(k-.5)*.16,1+(k-.5)*.16],[100*d['author_share'],100*d['owner_share']],color=CC[g],lw=1)
+b.legend(handles=[plt.Line2D([],[],marker='o',color=CC['L'],ms=5,lw=1,label='Low and lower-middle income'),plt.Line2D([],[],marker='s',color=CC['O'],ms=5,lw=1,label='Upper-middle and high income, except US')],loc='lower left',bbox_to_anchor=(-.02,1.02),fontsize=7)
+b.set_xticks([0,1],['Authorship of\nthe cited paper','Ownership of\nthe citing patent']); b.set_xlim(-.4,1.3); b.set_ylim(-2,72); b.set_ylabel('Share held in the country\nof collection (%)'); panel_letter(b,'b',dx=-.3,dy=1.3)
 save(f,'fig1')
 # Fig 2
 f,a=plt.subplots(figsize=(4.2,2.3)); rows=[('First publication, all',X['A_all']),('First publication, without US',X['A_without_US']),('Text-mined links, all',Y['A_all']),('Text-mined links, without US',Y['A_without_US'])]
